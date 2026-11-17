@@ -422,8 +422,17 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "36",
+          "date": "2026-11-17T05:11:06Z",
+          "localizedDescription": "Ferry 1.2.0 | All ten new features, plus a security fix\r\n\r\nNEW IN 1.2.0\r\n\r\n1. Approve new devices | With approval mode on, a device that scans your code can knock but no data moves until you tap Approve on the notification or in the app. Deny removes it and bars that key for good.\r\n2. Control Center control and interactive widget | Start and stop sharing from Control Center or the Lock Screen (iOS 18), or from the buttons on the widget (iOS 17). The control shows the real state, checked seconds ago.\r\n3. Per-device speed limits | Cap any device's download and upload separately: Off, 1, 2, 5, 10, 25 or 50 Mbit/s.\r\n4. Billing-cycle usage | Set your billing day and a monthly cap. Ferry warns at 80 percent and stops sharing at 100 percent. Monthly totals are summed from daily records, so a reset can never be missed while the app is closed.\r\n5. Usage history and CSV export | A day-by-day chart of the last 30 days and a per-day list, kept for about 13 months, plus a CSV export you can open in any spreadsheet app.\r\n6. Encrypted backup and restore | Export your whole setup (server key, devices, settings, denylist) as one password-encrypted file, and restore it on a fresh install. Validation happens before anything is applied.\r\n7. Session summary | When sharing stops, you get a summary: how long, how much data, which devices, and why it stopped.\r\n8. Timed pause | Pause a device for 15 minutes, an hour, until tomorrow, or indefinitely. Pauses end by the clock, even while the app is closed.\r\n9. Apple Watch app | See the sharing state and stop sharing from your wrist, and the Live Activity now also appears in the watch Smart Stack.\r\n10. One-time guest pass | A guest code that lives only in memory: the QR is valid for 10 minutes, the first device that uses it consumes it, and access ends after 4 hours. Nothing about it is saved or backed up.\r\n\r\nSECURITY FIX\r\n\r\nA connected device could reach other devices on your hotspot through Ferry. That path is closed: Ferry now refuses to forward traffic to the hotspot subnet, its own tunnel subnet, or the phone itself.\r\n\r\nALSO FIXED\r\n\r\n- Setups saved by 1.0 and 1.1 load cleanly, with every paired device kept.\r\n- The battery guard now stops at exactly the level you picked.\r\n- Copy pass throughout the app: consistent wording and spacing, and the word device used the same way everywhere.\r\n\r\nNOTES\r\n\r\n- Ferry's controls govern traffic inside the tunnel. A device that turns WireGuard off uses the hotspot directly, like any other hotspot client.\r\n- Guest keys are keys, not phones: two phones that import the same code are one device to Ferry.\r\n- Usage totals are labelled Ferry usage. They count what Ferry forwarded, which is what the caps and limits act on.\r\n\r\nInstall: sideload Ferry.ipa with your usual tool (Feather, AltStore, SideStore). It installs over 1.1.1 as an update; paired devices, settings and usage carry over.",
+          "downloadURL": "https://github.com/c12n/ferry/releases/download/v1.2.0/Ferry.ipa",
+          "size": 3921135,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.1",
-          "buildVersion": "23",
+          "buildVersion": "1.1.1",
           "date": "2026-11-07T00:32:15Z",
           "localizedDescription": "# Ferry v1.1.1 | unsigned IPA\r\n\r\nUnsigned sideload build of Ferry. Sign and install with SideStore, AltStore, or your usual sideloading tool.\r\n\r\n- **App:** Ferry 1.1.1 (build 23)\r\n- **Bundle ID:** com.c12n.tether\r\n- **Requires:** iOS 17.0 or later\r\n- **IPA size:** 3,517,443 bytes\r\n- **SHA-256:** fd122b38ecd5d0a585ed1bf70b10dcc04004c0f39aa022daf02c400ccd15c711\r\n\r\n## Tether is now Ferry\r\n\r\nSame app, new name. Tether is now called Ferry, to avoid confusion with other products called Tether.\r\n\r\nNothing else changes. The bundle ID stays com.c12n.tether, so this build installs as an update over Tether 1.1.0, and your paired devices, settings and usage history carry over. No device needs to be paired again.\r\n\r\n## Upstream\r\n\r\nSource: https://github.com/viktor-svirsky/tether (main @ e3ae272d5579197965b02b98364d332348081f2b)\r\nLicense: MIT, Copyright (c) 2026 Viktor Svirsky (see LICENSE in this repo)\r\n\r\nDownload Ferry on your iPhone, then any device that can install the WireGuard app or use the WireGuard protocol can use your hotspot, even when your cellular plan blocks or slows down Personal Hotspot.",
           "downloadURL": "https://github.com/c12n/ferry/releases/download/v1.1.1/Ferry.ipa",
@@ -449,11 +458,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.1.1",
-      "versionDate": "2026-11-07T00:32:15Z",
-      "versionDescription": "# Ferry v1.1.1 | unsigned IPA\r\n\r\nUnsigned sideload build of Ferry. Sign and install with SideStore, AltStore, or your usual sideloading tool.\r\n\r\n- **App:** Ferry 1.1.1 (build 23)\r\n- **Bundle ID:** com.c12n.tether\r\n- **Requires:** iOS 17.0 or later\r\n- **IPA size:** 3,517,443 bytes\r\n- **SHA-256:** fd122b38ecd5d0a585ed1bf70b10dcc04004c0f39aa022daf02c400ccd15c711\r\n\r\n## Tether is now Ferry\r\n\r\nSame app, new name. Tether is now called Ferry, to avoid confusion with other products called Tether.\r\n\r\nNothing else changes. The bundle ID stays com.c12n.tether, so this build installs as an update over Tether 1.1.0, and your paired devices, settings and usage history carry over. No device needs to be paired again.\r\n\r\n## Upstream\r\n\r\nSource: https://github.com/viktor-svirsky/tether (main @ e3ae272d5579197965b02b98364d332348081f2b)\r\nLicense: MIT, Copyright (c) 2026 Viktor Svirsky (see LICENSE in this repo)\r\n\r\nDownload Ferry on your iPhone, then any device that can install the WireGuard app or use the WireGuard protocol can use your hotspot, even when your cellular plan blocks or slows down Personal Hotspot.",
-      "downloadURL": "https://github.com/c12n/ferry/releases/download/v1.1.1/Ferry.ipa",
-      "size": 3517443,
+      "version": "1.2.0",
+      "versionDate": "2026-11-17T05:11:06Z",
+      "versionDescription": "Ferry 1.2.0 | All ten new features, plus a security fix\r\n\r\nNEW IN 1.2.0\r\n\r\n1. Approve new devices | With approval mode on, a device that scans your code can knock but no data moves until you tap Approve on the notification or in the app. Deny removes it and bars that key for good.\r\n2. Control Center control and interactive widget | Start and stop sharing from Control Center or the Lock Screen (iOS 18), or from the buttons on the widget (iOS 17). The control shows the real state, checked seconds ago.\r\n3. Per-device speed limits | Cap any device's download and upload separately: Off, 1, 2, 5, 10, 25 or 50 Mbit/s.\r\n4. Billing-cycle usage | Set your billing day and a monthly cap. Ferry warns at 80 percent and stops sharing at 100 percent. Monthly totals are summed from daily records, so a reset can never be missed while the app is closed.\r\n5. Usage history and CSV export | A day-by-day chart of the last 30 days and a per-day list, kept for about 13 months, plus a CSV export you can open in any spreadsheet app.\r\n6. Encrypted backup and restore | Export your whole setup (server key, devices, settings, denylist) as one password-encrypted file, and restore it on a fresh install. Validation happens before anything is applied.\r\n7. Session summary | When sharing stops, you get a summary: how long, how much data, which devices, and why it stopped.\r\n8. Timed pause | Pause a device for 15 minutes, an hour, until tomorrow, or indefinitely. Pauses end by the clock, even while the app is closed.\r\n9. Apple Watch app | See the sharing state and stop sharing from your wrist, and the Live Activity now also appears in the watch Smart Stack.\r\n10. One-time guest pass | A guest code that lives only in memory: the QR is valid for 10 minutes, the first device that uses it consumes it, and access ends after 4 hours. Nothing about it is saved or backed up.\r\n\r\nSECURITY FIX\r\n\r\nA connected device could reach other devices on your hotspot through Ferry. That path is closed: Ferry now refuses to forward traffic to the hotspot subnet, its own tunnel subnet, or the phone itself.\r\n\r\nALSO FIXED\r\n\r\n- Setups saved by 1.0 and 1.1 load cleanly, with every paired device kept.\r\n- The battery guard now stops at exactly the level you picked.\r\n- Copy pass throughout the app: consistent wording and spacing, and the word device used the same way everywhere.\r\n\r\nNOTES\r\n\r\n- Ferry's controls govern traffic inside the tunnel. A device that turns WireGuard off uses the hotspot directly, like any other hotspot client.\r\n- Guest keys are keys, not phones: two phones that import the same code are one device to Ferry.\r\n- Usage totals are labelled Ferry usage. They count what Ferry forwarded, which is what the caps and limits act on.\r\n\r\nInstall: sideload Ferry.ipa with your usual tool (Feather, AltStore, SideStore). It installs over 1.1.1 as an update; paired devices, settings and usage carry over.",
+      "downloadURL": "https://github.com/c12n/ferry/releases/download/v1.2.0/Ferry.ipa",
+      "size": 3921135,
       "minOSVersion": "17.0",
       "beta": false,
       "appPermissions": {
@@ -635,10 +644,10 @@
       "appID": "com.j0shua.S5LBox"
     },
     {
-      "identifier": "com.c12n.tether-1.1.1",
-      "title": "Tether 1.1.1 is out",
-      "caption": "Update Tether to version 1.1.1.",
-      "date": "2026-11-07T00:32:15Z",
+      "identifier": "com.c12n.tether-1.2.0",
+      "title": "Tether 1.2.0 is out",
+      "caption": "Update Tether to version 1.2.0.",
+      "date": "2026-11-17T05:11:06Z",
       "tintColor": "#0EA5E9",
       "imageURL": "https://c12nfeather.07051969.xyz/icons/tether.png",
       "notify": false,
