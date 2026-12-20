@@ -48,12 +48,12 @@
     "version": "0.5.1"
   },
   "tether": {
-    "buildVersion": "36",
+    "buildVersion": "41",
     "bundleIdentifier": "com.c12n.tether",
     "minOSVersion": "17.0",
     "name": "Ferry",
-    "tag": "v1.2.0",
-    "version": "1.2.0"
+    "tag": "v1.4.0",
+    "version": "1.4.0"
   },
   "viu-live-tv": {
     "buildVersion": "12",
